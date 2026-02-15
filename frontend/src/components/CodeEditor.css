@@ -1,0 +1,261 @@
+.code-editor {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.code-editor h2 {
+  margin-bottom: 2rem;
+  color: #2d3748;
+}
+
+.editor-container {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.header-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.btn-sample {
+  padding: 0.5rem 1rem;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.btn-sample:hover {
+  background-color: #059669;
+}
+
+.mode-selector {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.mode-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.mode-btn.active {
+  background-color: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.mode-btn:hover:not(.active) {
+  background-color: #f7fafc;
+}
+
+.language-selector {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.code-textarea {
+  width: 100%;
+  min-height: 300px;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.code-textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.error-input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.error-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.editor-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background-color: #667eea;
+  color: white;
+  flex: 1;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #5568d3;
+}
+
+.btn-primary:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: #e2e8f0;
+  color: #2d3748;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #cbd5e0;
+}
+
+.error-message {
+  background-color: #fee;
+  color: #c33;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.results-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.results-container h3 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #2d3748;
+}
+
+.result-section {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+.result-section h4 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.result-section.errors {
+  background-color: #fee;
+  border-left: 4px solid #c33;
+}
+
+.result-section.errors h4 {
+  color: #c33;
+}
+
+.result-section.issues {
+  background-color: #fef3cd;
+  border-left: 4px solid #f59e0b;
+}
+
+.result-section.issues h4 {
+  color: #f59e0b;
+}
+
+.result-section.improvements {
+  background-color: #d1fae5;
+  border-left: 4px solid #10b981;
+}
+
+.result-section.improvements h4 {
+  color: #10b981;
+}
+
+.result-section.explanation,
+.result-section.fix-steps {
+  background-color: #e0e7ff;
+  border-left: 4px solid #667eea;
+}
+
+.result-section.explanation h4,
+.result-section.fix-steps h4 {
+  color: #667eea;
+}
+
+.result-section ul,
+.result-section ol {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.result-section li {
+  margin-bottom: 0.5rem;
+}
+
+.quality-score {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f7fafc;
+  border-radius: 4px;
+  font-size: 1.1rem;
+}
+
+.quality-score strong {
+  color: #667eea;
+  font-size: 1.3rem;
+}
+
+@media (max-width: 768px) {
+  .editor-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .mode-selector,
+  .language-selector {
+    width: 100%;
+  }
+
+  .editor-actions {
+    flex-direction: column;
+  }
+}
